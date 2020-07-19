@@ -1,4 +1,4 @@
-#### :house: [Home](https://github.com/connect-foundation/2019-08/wiki)
+#### :house: [Home](https://github.com/Hydronium-ion/Rare-Client)
 #### ㄴ :ledger: [API](https://github.com/connect-foundation/2019-08/wiki/API)
 #### ㄴ :notebook: [그라운드 룰](https://github.com/Hydronium-ion/Rare-Client/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 #### ㄴ :computer: [코딩 컨벤션](https://github.com/connect-foundation/2019-08/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
