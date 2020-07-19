@@ -1,0 +1,7 @@
+#### :house: [Home](https://github.com/connect-foundation/2019-08/wiki)
+#### ㄴ :ledger: [API](https://github.com/connect-foundation/2019-08/wiki/API)
+#### ㄴ :ledger: [Ground Rule](https://github.com/connect-foundation/2019-08/wiki/%F0%9F%93%92Ground-Rule)
+#### ㄴ :scroll: [Github 사용규칙](https://github.com/connect-foundation/2019-08/wiki/GitHub-%EC%82%AC%EC%9A%A9%EA%B7%9C%EC%B9%99)
+#### ㄴ :computer: [코딩 컨벤션](https://github.com/connect-foundation/2019-08/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+#### ㄴ :pencil2: [STUDY](https://github.com/connect-foundation/2019-08/wiki/STUDY)
+#### ㄴ :thinking: [주간회고](https://github.com/connect-foundation/2019-08/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
