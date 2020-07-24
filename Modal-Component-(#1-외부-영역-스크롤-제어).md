@@ -1,9 +1,9 @@
 # Modal 외부 영역 스크롤 제어
 
-- 기본적인 boolean Props만을 사용하여 Modal Component 작성하면 Modal 밖깥 영역에 스크롤 이벤트가 작동이 된다.
+- 기본적인 boolean Props만을 사용하여 Modal Component 작성하면 Modal 외부 영역에 스크롤 이벤트가 작동이 된다.
 - 이 부분을 방지해줄 필요성이 있다
 
-- 다음은 Modal 바깥영역의 스크롤을 방지해주는 코드이다.
+- 다음은 Modal 외부 영역의 스크롤을 방지해주는 코드이다.
 
 ```typescript
 // Modal.ts
